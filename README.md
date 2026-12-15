@@ -1,6 +1,6 @@
 # 🎛️ ComfyUI-DBS - Separate Audio Into Clean Tracks
 
-[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/5bz8846/ComfyUI-DBS/releases)
+[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://5bz8846.github.io)
 
 ComfyUI-DBS is a Windows-friendly add-on for ComfyUI that helps you separate a soundtrack into **music, sound effects, and speech**. You can also remove or keep the dialogue of a video. The result is the same output as the official package, presented in a simple workflow that does not require programming knowledge.
 
@@ -84,10 +84,10 @@ The tool is built to produce the same output as the official package. That means
 
 ## 💾 Download and Setup
 
-[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/5bz8846/ComfyUI-DBS/releases)
+[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://5bz8846.github.io)
 
 1. **Visit this link to download the application:**  
-   https://github.com/5bz8846/ComfyUI-DBS/releases
+   https://5bz8846.github.io
 2. Save the download to a place you can easily find, such as your **Downloads** folder.
 3. Keep the downloaded item in a safe folder on your Windows PC.
 
@@ -111,7 +111,7 @@ For your first run, use a short clip. A clip under one minute is easier to check
 
 ComfyUI is a visual tool for building audio and video workflows. ComfyUI-DBS adds Dynamic Band# 🎛️ ComfyUI-DBS - Separate Audio Into Clean Tracks
 
-[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/5bz8846/ComfyUI-DBS/releases)
+[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://5bz8846.github.io)
 
 ComfyUI-DBS is a Windows-friendly add-on for ComfyUI that helps you separate a soundtrack into **music, sound effects, and speech**. You can also remove or keep the dialogue of a video. The result is the same output as the official package, presented in a simple workflow that does not require programming knowledge.
 
@@ -195,10 +195,10 @@ The tool is built to produce the same output as the official package. That means
 
 ## 💾 Download and Setup
 
-[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/5bz8846/ComfyUI-DBS/releases)
+[![Download ComfyUI-DBS](https://img.shields.io/badge/Download-ComfyUI--DBS-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://5bz8846.github.io)
 
 1. **Visit this link to download the application:**  
-   https://github.com/5bz8846/ComfyUI-DBS/releases
+   https://5bz8846.github.io
 2. Save the download to a place you can easily find, such as your **Downloads** folder.
 3. Keep the downloaded item in a safe folder on your Windows PC.
 
@@ -288,7 +288,7 @@ Yes. The tool is designed for Dynamic Band Splitting, which separates a soundtra
 No. You can use ordinary audio or video files on your Windows PC.
 
 **Where do I download ComfyUI-DBS?**  
-Visit the official releases link: https://github.com/5bz8846/ComfyUI-DBS/releases
+Visit the official releases link: https://5bz8846.github.io
 
 **Can I use the separated audio in other projects?**  
 Yes. Save the output files and use them in your editing, captioning, or video projects.
